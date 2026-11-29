@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-09-08T21:39:36.847Z",
+  "updatedAt": "2026-11-29T18:23:02.321Z",
   "bundles": [
     {
       "platform": "android",
-      "version": "1.0.007",
-      "url": "https://github.com/asammitte/voltdash-ota/releases/download/ota-v1.0.007/bundle-1.0.007.zip",
-      "checksum": "74af198ba2ced4f4b0a4a1f9764cbbeb2e71c291a231f159fd1567abe91bb1c451dc27cf93b6ba9775b0dd47691221dbd2894d0d86547b017ed894a6a6c0df240e0bc2426ff7e73892e89870b140760e9fe8e5c1c1e7c138ccba46373e852764989f5985a34153dd7cbf765dead8bf5f1d484ec6a69ff4c6b788d71d80ce879c4cf18b9f10de82789a336d8cee10ddd77215e735781c2d856cfb387969d8559fc5c410830274bd82a4aedf0ed2998e03641a1d01a35cd23024e416086336aa0c9210545ca8db344e9d4ffd100694d4600acd382df2123e024d00c2be568ee26d1153afb542ba7c16c0be1822e93c4d177ec6ead158313c04768866e1564c82e8",
-      "sessionKey": "TxU4tQocwYA3beTZw0BxFQ==:iCVIdCudAzFxZBflQvxZCROh1mVBArZXSSZdp4ex/pFlr6vd7uahuZAORIhc66CwVbIxV5K4tlg2uIHDhWgjDcLp6gMCbl4B1a4KzEcBqbSjwq/ICtT9A6bqQxv/ROejBDoEDCGQO/AvNYgilARjOoQthoTODTFcsFw5bJpV+yYaxqiXZAI3Ku0ndsK/3CZG0uIOwiBNIJs4fn/iU56qmBZsdIWYB/s7hUAiDtEb6JiWTfsp7KoMBMpJzQ5jlEeiHBo+FJqsjeIrMJtRsapnyKnK5mIuP1dZUKjz2H46TSidnS+bSXnpD2QZMaIvwMLZCn0mLSN1/19oXjREYKvgmQ==",
+      "version": "1.0.008",
+      "url": "https://github.com/asammitte/voltdash-ota/releases/download/ota-v1.0.008/bundle-1.0.008.zip",
+      "checksum": "5755f02a6f6efcecfa6c24a37e920890ac45fc88ff8f259a3300591cc759eb01ea1e2805937dce7809de7b1bda05bf6bb573a57bfba75a08bc2b6b2e98a7f399788f066952a03f9637727e75221f52086beca0ea1467937eeda623ef2d73d6763bfd0f7482605f6c6ba27ea06cd9743b4e990aa5c0ffb3dfa240c854ed7fb3610ee891ead90dbfba3c841809cd8b6ec1d911c8114536ae2114c1806e692db94b10a2737ff4a3d8b1d67bdcbd47a3358e1b29068fe4533673ba7a4d272bae24ac60e55b0ae30dfdf96544a1a0a8b961628cea2d252364e7b895614d6ad2537827d40586d1f3352d9212d58ead584d793bd8f4d5fe27dfbf52b9be74287d0aff78",
+      "sessionKey": "+Q1RjRfH2agxidQGulGzcw==:BRF7cs8tz1JD5jL/tORNfpAfHwGWNkWBzBllLaC2BM7tlHI/D39TmRmxpSLCGmxJanBVbEySOkWVWx6joaYHYWL3gj3Czem9D4t54wysDHkMX+n3+wkOUJ4OAa9GfT+tnOW2dRiFIpC2w+I0ZCDkPlI+SWz80XpwkQJ8Tk+pDNuHhEnBzqRUH1xn39mRXAWMlx3sBW5mlRJINlGwtTy4hYl2It8Lsn9gN92gDcJvVjZy4pdC3grF4z60ONheMbuGXRROMi0QmhjCY3t1k7S4JeBQoCRdZlnvO3UlDJmZvzvE4IR1himShz2I8h8FrFp15CFyja9I6EVou2cS8qxyaQ==",
       "nativeVersion": "1.0.18",
       "minNativeVersion": "1.0.18",
       "notes": "",
@@ -14,10 +14,10 @@
     },
     {
       "platform": "ios",
-      "version": "1.0.007",
-      "url": "https://github.com/asammitte/voltdash-ota/releases/download/ota-v1.0.007/bundle-1.0.007.zip",
-      "checksum": "74af198ba2ced4f4b0a4a1f9764cbbeb2e71c291a231f159fd1567abe91bb1c451dc27cf93b6ba9775b0dd47691221dbd2894d0d86547b017ed894a6a6c0df240e0bc2426ff7e73892e89870b140760e9fe8e5c1c1e7c138ccba46373e852764989f5985a34153dd7cbf765dead8bf5f1d484ec6a69ff4c6b788d71d80ce879c4cf18b9f10de82789a336d8cee10ddd77215e735781c2d856cfb387969d8559fc5c410830274bd82a4aedf0ed2998e03641a1d01a35cd23024e416086336aa0c9210545ca8db344e9d4ffd100694d4600acd382df2123e024d00c2be568ee26d1153afb542ba7c16c0be1822e93c4d177ec6ead158313c04768866e1564c82e8",
-      "sessionKey": "TxU4tQocwYA3beTZw0BxFQ==:iCVIdCudAzFxZBflQvxZCROh1mVBArZXSSZdp4ex/pFlr6vd7uahuZAORIhc66CwVbIxV5K4tlg2uIHDhWgjDcLp6gMCbl4B1a4KzEcBqbSjwq/ICtT9A6bqQxv/ROejBDoEDCGQO/AvNYgilARjOoQthoTODTFcsFw5bJpV+yYaxqiXZAI3Ku0ndsK/3CZG0uIOwiBNIJs4fn/iU56qmBZsdIWYB/s7hUAiDtEb6JiWTfsp7KoMBMpJzQ5jlEeiHBo+FJqsjeIrMJtRsapnyKnK5mIuP1dZUKjz2H46TSidnS+bSXnpD2QZMaIvwMLZCn0mLSN1/19oXjREYKvgmQ==",
+      "version": "1.0.008",
+      "url": "https://github.com/asammitte/voltdash-ota/releases/download/ota-v1.0.008/bundle-1.0.008.zip",
+      "checksum": "5755f02a6f6efcecfa6c24a37e920890ac45fc88ff8f259a3300591cc759eb01ea1e2805937dce7809de7b1bda05bf6bb573a57bfba75a08bc2b6b2e98a7f399788f066952a03f9637727e75221f52086beca0ea1467937eeda623ef2d73d6763bfd0f7482605f6c6ba27ea06cd9743b4e990aa5c0ffb3dfa240c854ed7fb3610ee891ead90dbfba3c841809cd8b6ec1d911c8114536ae2114c1806e692db94b10a2737ff4a3d8b1d67bdcbd47a3358e1b29068fe4533673ba7a4d272bae24ac60e55b0ae30dfdf96544a1a0a8b961628cea2d252364e7b895614d6ad2537827d40586d1f3352d9212d58ead584d793bd8f4d5fe27dfbf52b9be74287d0aff78",
+      "sessionKey": "+Q1RjRfH2agxidQGulGzcw==:BRF7cs8tz1JD5jL/tORNfpAfHwGWNkWBzBllLaC2BM7tlHI/D39TmRmxpSLCGmxJanBVbEySOkWVWx6joaYHYWL3gj3Czem9D4t54wysDHkMX+n3+wkOUJ4OAa9GfT+tnOW2dRiFIpC2w+I0ZCDkPlI+SWz80XpwkQJ8Tk+pDNuHhEnBzqRUH1xn39mRXAWMlx3sBW5mlRJINlGwtTy4hYl2It8Lsn9gN92gDcJvVjZy4pdC3grF4z60ONheMbuGXRROMi0QmhjCY3t1k7S4JeBQoCRdZlnvO3UlDJmZvzvE4IR1himShz2I8h8FrFp15CFyja9I6EVou2cS8qxyaQ==",
       "nativeVersion": "1.0.18",
       "minNativeVersion": "1.0.18",
       "notes": "",
